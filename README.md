@@ -1,3 +1,3 @@
 # work_sheet_maker
 
-A new Flutter project.
+simple and efficient worksheet generator built with Flutter. It allows educators and trainers to quickly create, customize, and export educational worksheets and test papers.
